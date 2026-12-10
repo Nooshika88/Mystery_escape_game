@@ -65,5 +65,15 @@ Mystery Escape Game is a simple text-based Python game. The player wakes up in a
 
 ## Contributors
 
-- [Your Name] — Game development
-- [Teammate's Name] — Testing and documentation
+<p align="center">
+  <a href="https://github.com/Nooshika88">
+    <img src="https://img.shields.io/badge/✨_Visit_My_GitHub-8A63D2?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="Visit My GitHub">
+  </a>
+</p>
+
+
+<p align="center">
+  <a href="https://github.com/Nooshika88/mystery_escape_game">
+    <img src="https://img.shields.io/badge/🚀_Explore_Repository-Mystery_Escape_Game-8A63D2?style=for-the-badge&labelColor=181717" alt="Explore Repository">
+  </a>
+</p>

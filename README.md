@@ -2,50 +2,44 @@
 
 ## Description
 
-Mystery Escape Game is a simple text-based Python game. The player wakes up in a locked room and must explore the room, find a key, and use it to unlock the door.
+Mystery Escape Game is a text-based Python game where players must solve simple challenges, find hidden keys, and escape from three locked rooms.
 
 ## Features
 
+- Three interactive rooms.
+- Different challenges in each room.
+- Hidden keys and secret codes.
+- Two hints available in each room.
 - Interactive menu with four choices.
-- Check whether the door is locked or unlocked.
-- Search under the table to find the hidden key.
-- Look at the window and receive a message about it.
-- Use up to two hints during the game.
-- Receive an error message when entering an invalid choice.
-- Escape the room after finding the key and choosing the door.
+- Input validation for incorrect choices.
+- A final escape challenge.
 
-## Folders
-```
-│   .gitignore
-│    main.py
-│    README.md
-│
-└───img
-        img2.jpg
-```
+## Game Rooms
+
+### Room 1
+- Find a hidden key under the table.
+- Unlock the door to enter Room 2.
+
+### Room 2
+- Find a note behind the painting.
+- Use the code `2580` to unlock the door.
+
+### Room 3
+- Find the final key inside the drawer.
+- Unlock the final door and escape!
 
 ## How to Run
 
 ### Requirements
-
 - Python 3 installed on your computer.
-- No external Python packages are required.
+- No external libraries required.
 
-### Steps
+### Instructions
 
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/<your-username>/mystery_escape_game.git
-   ```
-
-2. Open the project folder:
-
-   ```bash
-   cd mystery_escape_game
-   ```
-
-3. Run the game:
+1. Download or clone the repository.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run the following command:
 
    ```bash
    python main.py
@@ -57,11 +51,19 @@ Mystery Escape Game is a simple text-based Python game. The player wakes up in a
    py main.py
    ```
 
-4. Follow the menu in the terminal. Choose an option by entering `1`, `2`, `3`, or `4`.
+5. Follow the instructions displayed in the terminal and enjoy the game!
 
 ## Screenshots
 
-![Mystery Escape Game running in the terminal](img\img2.jpg)
+![Mystery Escape Game](img\img3.jpg)
+
+
+
+## Technologies
+
+- Python 3
+- Git
+- GitHub
 
 ## Contributors
 
